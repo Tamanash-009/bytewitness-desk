@@ -1,0 +1,1 @@
+{"name":"bytewitness-desk","private":true,"type":"module","version":"1.1.0","scripts":{"test":"node --test tests/core.test.mjs","build":"node build.mjs","dev":"python -m http.server 4178 --directory dist"},"engines":{"node":">=20"}}

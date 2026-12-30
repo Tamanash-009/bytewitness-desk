@@ -1,0 +1,16 @@
+{
+  "schema": "bytewitness-manifest/v1",
+  "artifacts": [
+    {
+      "path": "demo-index.html",
+      "sha256": "005b6ff4e75e1e8ca91612466e7aebdcb5171ef1d06dbab17f6875635a68063d",
+      "bytes": 45
+    },
+    {
+      "path": "demo.js",
+      "sha256": "6394ae2f5faf8a412c51fdb219e335432e8c2b811cbfcc3dc713584599cfa980",
+      "bytes": 39
+    }
+  ],
+  "revision": "synthetic-fixture-A"
+}

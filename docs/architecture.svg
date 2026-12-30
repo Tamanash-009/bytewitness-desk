@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="610" viewBox="0 0 1120 610">
+<rect width="1120" height="610" fill="#eef1f5"/><rect x="20" y="20" width="1080" height="570" rx="15" fill="#fff" stroke="#ccd5e0"/>
+<text x="55" y="66" font-family="Arial,sans-serif" font-size="25" fill="#17243a" font-weight="bold">ByteWitness Desk / Architecture</text>
+<text x="55" y="91" font-family="monospace" fill="#64758c" font-size="13">Local-only evidence intake • no code execution • no remote verification</text>
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5 0 9Z" fill="#607495"/></marker></defs>
+<g font-family="Arial,sans-serif">
+<rect x="55" y="135" width="250" height="118" rx="10" fill="#e8efff" stroke="#a9bbeb"/>
+<text x="76" y="164" font-size="17" font-weight="bold" fill="#17243a">Candidate bytes</text><text x="76" y="189" font-size="13" fill="#415570">File / directory selection</text><text x="76" y="209" font-size="13" fill="#415570">Bounded count, size, path checks</text>
+<rect x="55" y="281" width="250" height="105" rx="10" fill="#e8efff" stroke="#a9bbeb"/>
+<text x="76" y="310" font-size="17" font-weight="bold" fill="#17243a">Declared manifest</text><text x="76" y="335" font-size="13" fill="#415570">Strict schema + exact paths</text><text x="76" y="355" font-size="13" fill="#415570">Expected SHA-256</text>
+<rect x="55" y="417" width="250" height="106" rx="10" fill="#fff4dc" stroke="#e2c682"/>
+<text x="76" y="446" font-size="17" font-weight="bold" fill="#6c4c13">Supplied test claims</text><text x="76" y="471" font-size="13" fill="#765d29">JSON / CSV validation only</text><text x="76" y="491" font-size="13" fill="#765d29">Never executed here; revision supplied</text>
+<rect x="375" y="135" width="340" height="251" rx="12" fill="#152035"/>
+<text x="400" y="170" font-weight="bold" font-size="19" fill="#fff">Browser-local reconciler</text>
+<rect x="402" y="185" width="286" height="62" rx="8" fill="#283b60"/><text x="421" y="212" font-size="15" font-weight="bold" fill="#fff">WebCrypto SHA-256</text><text x="421" y="232" font-size="12" fill="#bbcbe2">Actual selected bytes</text>
+<rect x="402" y="264" width="286" height="92" rx="8" fill="#283b60"/><text x="421" y="289" font-size="15" font-weight="bold" fill="#fff">Exact reconciliation</text><text x="421" y="311" font-size="13" fill="#c3d0e5">Matched / mismatch / missing / extra</text><text x="421" y="331" font-size="13" fill="#c3d0e5">Unsupported or unreadable</text>
+<rect x="375" y="417" width="340" height="106" rx="10" fill="#fff4dc" stroke="#e2c682"/><text x="400" y="449" font-size="17" font-weight="bold" fill="#6c4c13">Declared evidence only</text><text x="400" y="475" font-size="13" fill="#765d29">Claim counts + revision ID comparison</text><text x="400" y="496" font-size="13" fill="#765d29">Mismatch / incomplete / agreement only</text>
+<rect x="785" y="135" width="278" height="118" rx="10" fill="#e5f0e9" stroke="#9bbca7"/><text x="805" y="163" font-size="17" font-weight="bold" fill="#245b3e">Current observation</text><text x="805" y="187" font-size="13" fill="#415570">Input edit invalidates result</text><text x="805" y="207" font-size="13" fill="#415570">Inspect actual / expected digests</text>
+<rect x="785" y="281" width="278" height="105" rx="10" fill="#f0f3f7" stroke="#ccd5e0"/><text x="805" y="310" font-size="17" font-weight="bold" fill="#17243a">Explicit snapshot</text><text x="805" y="335" font-size="13" fill="#415570">Local digest and path fingerprints</text><text x="805" y="355" font-size="13" fill="#415570">Compare sealed observations</text>
+<rect x="785" y="417" width="278" height="106" rx="10" fill="#e8efff" stroke="#a9bbeb"/><text x="805" y="446" font-size="17" font-weight="bold" fill="#17243a">Human-approved export</text><text x="805" y="471" font-size="13" fill="#415570">Counts + supplied revision state</text><text x="805" y="491" font-size="13" fill="#415570">No filenames, hashes or raw bytes</text>
+</g>
+<g stroke="#607495" stroke-width="2.2" fill="none" marker-end="url(#arr)"><path d="M305 194H375"/><path d="M305 335H375"/><path d="M305 470H375"/><path d="M715 194H785"/><path d="M924 253V281"/><path d="M924 386V417"/><path d="M715 470H785"/></g>
+<text x="55" y="560" font-family="Arial,sans-serif" font-size="13" fill="#64758c">App shell cached via service worker • no source data in service worker cache • ledger is local, not signed or tamper-proof</text>
+</svg>
