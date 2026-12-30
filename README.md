@@ -3,7 +3,8 @@
 <h1>ByteWitness Desk</h1>
 <p><strong>Bring bytes, not promises.</strong></p>
 <p>A browser-local release evidence intake workbench for reviewing AI-generated and human-built software.</p>
-<p><b>v1.1.0 · Private release candidate · PWA · No service credentials · No test execution</b></p>
+<p><b>v1.1.0 · Public portfolio demo · PWA · No service credentials · No test execution</b></p>
+<p><a href="https://bytewitness-desk.vercel.app/">Open the live demo</a></p>
 </div>
 
 ![Actual Chromium desktop preview of ByteWitness Desk](docs/desktop.png)
@@ -116,7 +117,7 @@ The optional source and test `revision` fields must be exact safe strings up to 
 - `tests/browser.py`: actual Chromium/Playwright local checks with production-like response headers. Includes real synthetic fixture, actual file+manifest+CSV imports, nested folder selection, hash disclosure, report download, explicit review/staleness, snapshots and comparison, offline reload and actual WebCrypto offline computation, inert hostile text, mobile overflow and guide, all-local-byte-match/test-pass source A versus deployment B mismatch, correct supplied A/A/A agreement with explicit non-authentication, missing deployment ID and edit invalidation. See `docs/browser-evidence.json` for the exact final check list.
 - Reproduce browser checks with Python Playwright and an installed Chromium executable: `CHROMIUM_PATH=/path/to/chromium python tests/browser.py`. The default environment path used for this release is configurable and not bundled.
 - Screenshots captured from the real local Chromium entry point: desktop, ledger, 390px mobile, onboarding.
-- No physical-device install, cross-browser verification, public hosting smoke test, independent security audit or production-data trial is claimed.
+- No physical-device install, cross-browser verification, independent security audit or production-data trial is claimed. The hosted demo is a personal portfolio demonstration; the local browser suite was rerun before publication.
 
 ## Interpretation limits
 
@@ -137,4 +138,4 @@ build.mjs       Dependency-free static build
 vercel.json     Static deployment settings and security headers
 ```
 
-The project has not been assigned a license. Publication and any distribution license should be selected by the repository owner.
+The source is public; the project has not been assigned a distribution license. License selection remains with the repository owner.
